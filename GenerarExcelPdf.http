@@ -1,0 +1,6 @@
+@GenerarExcelPdf_HostAddress = http://localhost:5131
+
+GET {{GenerarExcelPdf_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
